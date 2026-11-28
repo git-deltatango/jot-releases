@@ -1,14 +1,14 @@
 {
-  "version": "0.8.0-rc1",
-  "versionCode": 80001,
-  "published": "2026-11-28T16:36:18Z",
-  "notes": "Merge pull request #8 from git-deltatango/cursor/milestone-8-in-app-updates-3969\n\nAdd in-app updates for Jot 0.8.0",
+  "version": "0.8.0-rc2",
+  "versionCode": 80002,
+  "published": "2026-11-28T17:18:18Z",
+  "notes": "Merge pull request #9 from git-deltatango/cursor/m8-fix-arch-repo-gpg-3969\n\nFix Arch release signing and publish latest.json last",
   "android": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.8.0-rc1/jot-0.8.0-rc1.apk",
-    "sha256": "e2e5c3e281b599512ad1facba1183cf69dbf63f787fb39a59774a366361be008"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.8.0-rc2/jot-0.8.0-rc2.apk",
+    "sha256": "d05261e62e5960e2bc83eaf49ea374cec799505f35aa092c4555ba445c725ef9"
   },
   "arch": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.8.0rc1-1-x86_64.pkg.tar.zst",
-    "sha256": "42b7ed04f734020e064a2213dd355ead2b2d7448b6d8eb8f75882663db3f86a9"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.8.0rc2-1-x86_64.pkg.tar.zst",
+    "sha256": "507e8a2c9299a94fe8f3eda52eead8b1654598fd8506bdc3d0ee4111c87485c1"
   }
 }
