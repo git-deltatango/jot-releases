@@ -1,14 +1,14 @@
 {
-  "version": "0.8.0",
-  "versionCode": 80099,
-  "published": "2026-11-29T16:24:50Z",
-  "notes": "Merge pull request #11 from git-deltatango/cursor/m8-fix-conflict-resolve-3969\n\nUpload the chosen side when a sync conflict is resolved",
+  "version": "0.9.0-rc1",
+  "versionCode": 90001,
+  "published": "2026-12-18T16:12:43Z",
+  "notes": "Release v0.9.0-rc1",
   "android": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.8.0/jot-0.8.0.apk",
-    "sha256": "d8f50499c8588da33b8cf74055b9065495165a52da094f554204da952f113b7b"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.9.0-rc1/jot-0.9.0-rc1.apk",
+    "sha256": "19a2bff1fbd4add39361412f8276f7cb9bc984df84f6689be32db5459cb0a6df"
   },
   "arch": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.8.0-1-x86_64.pkg.tar.zst",
-    "sha256": "337e4356fe97b87b8eee015292217bb3f3d3843b1c08e160d4d427734ebfbd71"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.9.0rc1-1-x86_64.pkg.tar.zst",
+    "sha256": "4fc41c197e9be6f10e2072fd8478b1379fa891609a0602cdc2c6eb95da6adb98"
   }
 }
