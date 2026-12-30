@@ -1,14 +1,14 @@
 {
-  "version": "0.10.3",
-  "versionCode": 100399,
-  "published": "2026-12-29T22:34:49Z",
-  "notes": "Release v0.10.3",
+  "version": "0.10.4",
+  "versionCode": 100499,
+  "published": "2026-12-30T00:07:18Z",
+  "notes": "Notes now sync through the cloud using your real Notes folder. Each device backs up Notes to Notes-backup once, before its first sync. The first sync merges and never overwrites or deletes.",
   "android": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.3/jot-0.10.3.apk",
-    "sha256": "c333596fc9c8084ac4d0d87e1f3d33ca2c9342219c1359065ba462ac65cc2c03"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.4/jot-0.10.4.apk",
+    "sha256": "049a19071e7f4216c8c50c9bd69166ef79744bfe44ecc2990ff997f45b352305"
   },
   "arch": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.3-1-x86_64.pkg.tar.zst",
-    "sha256": "51edd33a7aa370a3eb08c9d3461bf6920ea8ccac24217145d708f9b64700d393"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.4-1-x86_64.pkg.tar.zst",
+    "sha256": "665e961095d61043f936b369f5b558b5c9242ed3eee29777209e90ebc6cdc01b"
   }
 }
