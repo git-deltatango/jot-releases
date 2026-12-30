@@ -1,14 +1,14 @@
 {
-  "version": "0.10.6",
-  "versionCode": 100699,
-  "published": "2026-12-30T16:08:26Z",
-  "notes": "Release v0.10.6",
+  "version": "0.10.7",
+  "versionCode": 100799,
+  "published": "2026-12-30T18:04:22Z",
+  "notes": "The first line of a note is now plain text unless you make it a heading. Fixed backspace not working on titles and headings. Headings are smaller and phone margins are narrower.",
   "android": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.6/jot-0.10.6.apk",
-    "sha256": "d208a91e41ed1204b935877bd35dc604f11456a8d2d2d7a25cea6be84daeb2dc"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.7/jot-0.10.7.apk",
+    "sha256": "1b0849636ab16fdbef311143a8eadda106555e46656fd973d4abebae07285b68"
   },
   "arch": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.6-1-x86_64.pkg.tar.zst",
-    "sha256": "30d7c90527b1a09d4abf4c140bece5c484770f73251e1f61b8bc85704280cb30"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.7-1-x86_64.pkg.tar.zst",
+    "sha256": "f5cd9b01ed0b3b312167b7af4ece3e6a5de5e56b649ffad64111a8cc367bd699"
   }
 }
