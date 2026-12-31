@@ -1,14 +1,14 @@
 {
-  "version": "0.10.13",
-  "versionCode": 101399,
-  "published": "2026-12-31T17:09:32Z",
-  "notes": "Release v0.10.13",
+  "version": "0.10.14",
+  "versionCode": 101499,
+  "published": "2026-12-31T19:09:36Z",
+  "notes": "Release v0.10.14",
   "android": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.13/jot-0.10.13.apk",
-    "sha256": "5711ccc4b5ea23d851ef81768279b99436eff85e826f744c1f265cd9d6d5b076"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.14/jot-0.10.14.apk",
+    "sha256": "3b697085815cd60741823bd2a901fe00c740cd3a6d96acb9a7ba5672a9d2d407"
   },
   "arch": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.13-1-x86_64.pkg.tar.zst",
-    "sha256": "af27d3e8d0b86cabe4c80768d7757af668aeb5b4b0d5ea7ae4eecaf1e8c26a17"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.14-1-x86_64.pkg.tar.zst",
+    "sha256": "7902797cca56c2e5c318bc18e26880df6481aa43167003756ecff108c5829d37"
   }
 }
