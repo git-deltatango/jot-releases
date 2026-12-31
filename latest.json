@@ -1,14 +1,14 @@
 {
-  "version": "0.10.11",
-  "versionCode": 101199,
-  "published": "2026-12-31T04:29:32Z",
-  "notes": "Fixed the oversized pencil on the Android launch screen; code block menu moved to the top-right corner; smaller H1 with tighter spacing on the larger headings; more space above tags on cards; card and list view now share the same title and preview styles.",
+  "version": "0.10.12",
+  "versionCode": 101299,
+  "published": "2026-12-31T14:58:59Z",
+  "notes": "Pinned notes now sit in their own Pinned section at the top with no pin icon, so titles line up; cards show the full title and the note as written; long-press to select one or more notes, then pin or delete them from the selection bar (trash icons removed from cards and list rows); code block text no longer runs into the three-dot menu.",
   "android": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.11/jot-0.10.11.apk",
-    "sha256": "2dc24af3518380f5d0d004259b11300fd5e48f573da8ae8f676e1536b3234a03"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.12/jot-0.10.12.apk",
+    "sha256": "afe55c2358d07d32f1259acf01f60acfed0c3cb3f4ab344e8ee9fb9a382b4d43"
   },
   "arch": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.11-1-x86_64.pkg.tar.zst",
-    "sha256": "4fec41fb962f064e86f925e38ad7b30fa5aa913bb997b001ffaeab4c9eecb531"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.12-1-x86_64.pkg.tar.zst",
+    "sha256": "595ac60fe83815648cc8b31c8fca4aa0d9561662b1618a77d39c5b37fd85f017"
   }
 }
