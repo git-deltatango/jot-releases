@@ -1,14 +1,14 @@
 {
-  "version": "0.10.10",
-  "versionCode": 101099,
-  "published": "2026-12-31T03:25:50Z",
-  "notes": "Bigger, clearer heading sizes (H1-H6) with a little more space under H1 and H2; bottom toolbar keeps the hide-keyboard arrow in its own section and fits tools without cutting one off; Android launch screen and home screen icons no longer cut off, smaller pencil; card view shows a 2-line bold title and the preview fills the card; previews in card and list view no longer show markdown symbols.",
+  "version": "0.10.11",
+  "versionCode": 101199,
+  "published": "2026-12-31T04:29:32Z",
+  "notes": "Fixed the oversized pencil on the Android launch screen; code block menu moved to the top-right corner; smaller H1 with tighter spacing on the larger headings; more space above tags on cards; card and list view now share the same title and preview styles.",
   "android": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.10/jot-0.10.10.apk",
-    "sha256": "dad66ba1ad2715a728b3d4addbc7e83896e9d5c23cbabef741d2748fb35aea13"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.11/jot-0.10.11.apk",
+    "sha256": "2dc24af3518380f5d0d004259b11300fd5e48f573da8ae8f676e1536b3234a03"
   },
   "arch": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.10-1-x86_64.pkg.tar.zst",
-    "sha256": "2e03e2def7cd94717348f6db05fa88c01145a9c3b1d1a7c18df6523c22cb78b6"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.11-1-x86_64.pkg.tar.zst",
+    "sha256": "4fec41fb962f064e86f925e38ad7b30fa5aa913bb997b001ffaeab4c9eecb531"
   }
 }
