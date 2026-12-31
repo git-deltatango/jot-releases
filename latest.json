@@ -1,14 +1,14 @@
 {
-  "version": "0.10.12",
-  "versionCode": 101299,
-  "published": "2026-12-31T14:58:59Z",
-  "notes": "Pinned notes now sit in their own Pinned section at the top with no pin icon, so titles line up; cards show the full title and the note as written; long-press to select one or more notes, then pin or delete them from the selection bar (trash icons removed from cards and list rows); code block text no longer runs into the three-dot menu.",
+  "version": "0.10.13",
+  "versionCode": 101399,
+  "published": "2026-12-31T17:09:32Z",
+  "notes": "Release v0.10.13",
   "android": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.12/jot-0.10.12.apk",
-    "sha256": "afe55c2358d07d32f1259acf01f60acfed0c3cb3f4ab344e8ee9fb9a382b4d43"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.13/jot-0.10.13.apk",
+    "sha256": "5711ccc4b5ea23d851ef81768279b99436eff85e826f744c1f265cd9d6d5b076"
   },
   "arch": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.12-1-x86_64.pkg.tar.zst",
-    "sha256": "595ac60fe83815648cc8b31c8fca4aa0d9561662b1618a77d39c5b37fd85f017"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.13-1-x86_64.pkg.tar.zst",
+    "sha256": "af27d3e8d0b86cabe4c80768d7757af668aeb5b4b0d5ea7ae4eecaf1e8c26a17"
   }
 }
