@@ -1,14 +1,14 @@
 {
-  "version": "0.10.9",
-  "versionCode": 100999,
-  "published": "2026-12-30T21:32:54Z",
-  "notes": "Fixed code block backgrounds drifting after switching apps. Improved inline tags, aligned the slash menu and hid it when nothing matches, and expanded the formatting toolbar with undo, colors, highlight, links and more.",
+  "version": "0.10.10",
+  "versionCode": 101099,
+  "published": "2026-12-31T03:25:50Z",
+  "notes": "Bigger, clearer heading sizes (H1-H6) with a little more space under H1 and H2; bottom toolbar keeps the hide-keyboard arrow in its own section and fits tools without cutting one off; Android launch screen and home screen icons no longer cut off, smaller pencil; card view shows a 2-line bold title and the preview fills the card; previews in card and list view no longer show markdown symbols.",
   "android": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.9/jot-0.10.9.apk",
-    "sha256": "116143da4efdaeb6de9206a26614d509cb909d733b98a258fcd82a7b466049cf"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/v0.10.10/jot-0.10.10.apk",
+    "sha256": "dad66ba1ad2715a728b3d4addbc7e83896e9d5c23cbabef741d2748fb35aea13"
   },
   "arch": {
-    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.9-1-x86_64.pkg.tar.zst",
-    "sha256": "a9136650eb7ae6744f3c615427fffddaece9bf16bf9a9a9da5b561766a9778e7"
+    "url": "https://github.com/git-deltatango/jot-releases/releases/download/arch-repo/jot-0.10.10-1-x86_64.pkg.tar.zst",
+    "sha256": "2e03e2def7cd94717348f6db05fa88c01145a9c3b1d1a7c18df6523c22cb78b6"
   }
 }
